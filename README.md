@@ -17,7 +17,7 @@ AI coding agents write the code under my direction. I pick what to build, design
 ### Case studies
 
 - [Invoice IDP & RPA](https://aspandos.com/work/camunda-invoice/): a Camunda 8 demo on my PC, on made-up invoices. A local model reads each invoice, a DMN table decides which ones need a person, and a Robot Framework robot types the approved ones into a mock ERP.
-- [Lead Intake](https://aspandos.com/work/lead-intake/): a live web form. Write to a made-up company as a customer, and n8n and Claude sort your message within seconds.
+- [Lead Intake](https://aspandos.com/work/lead-intake/): a live web form. Write to a made-up company as a customer, and n8n and Claude sort your message within seconds. The code is public: [n8n-lead-intake](https://github.com/aspandos/n8n-lead-intake).
 - [Insurance Assistant](https://aspandos.com/work/insurer-assistant/): a Claude chat guide to a Czech health insurer's public pages. Code checks every quote, number and link.
 - [CRM Campaign](https://aspandos.com/work/crm-campaign/): a demo bank campaign on simulated data. SQL chooses the clients, Mautic sends the messages, and a report measures the result against a group that got nothing.
 
